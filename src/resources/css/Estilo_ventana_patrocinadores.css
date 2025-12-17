@@ -1,0 +1,26 @@
+#AnchorPane {
+    -fx-background-image: url("../img/general/patrocinadoresbackground.jpg");
+    -fx-background-size: cover;
+}
+
+.label {
+    -fx-text-fill: white;
+}
+
+
+.button {
+    -fx-border-radius: 10px;
+    -fx-border-width: 2px;
+    -fx-border-color: white;
+    
+    -fx-background-color: red;
+    -fx-text-fill: white;
+    
+    /* Para evitar que el fondo sobresalga */
+    -fx-background-radius: 10px;
+    -fx-background-insets: 2;
+}
+
+.button:hover {
+    -fx-cursor: hand;
+}

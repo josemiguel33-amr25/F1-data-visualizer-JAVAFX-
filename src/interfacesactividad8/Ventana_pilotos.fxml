@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- * -->
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<AnchorPane id="AnchorPane" prefHeight="450.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="interfacesactividad8.Ventana_pilotos_Controller">
+   <children>
+      <ImageView fx:id="imagen_logo" fitHeight="86.0" fitWidth="181.0" layoutX="10.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true" />
+      <GridPane layoutX="51.0" layoutY="69.0" prefHeight="325.0" prefWidth="682.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <ImageView fx:id="imagen1" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen2" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen3" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen4" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="3">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen5" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="4">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen10" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="4" GridPane.rowIndex="1">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen20" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="4" GridPane.rowIndex="3">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen6" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen7" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen8" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.rowIndex="1">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen9" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="3" GridPane.rowIndex="1">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen16" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="3">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen17" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="3">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen18" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.rowIndex="3">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen19" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="3" GridPane.rowIndex="3">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen11" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="2">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen12" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen13" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.rowIndex="2">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen14" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="3" GridPane.rowIndex="2">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+            <ImageView fx:id="imagen15" fitHeight="86.0" fitWidth="136.0" onMouseClicked="#tocarImagen" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="4" GridPane.rowIndex="2">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></ImageView>
+         </children>
+      </GridPane>
+      <Button fx:id="botonMenu" layoutX="14.0" layoutY="407.0" mnemonicParsing="false" onAction="#irMenuPrincipal" prefHeight="40.0" prefWidth="128.0" text="Menu Principal" />
+   </children>
+</AnchorPane>
